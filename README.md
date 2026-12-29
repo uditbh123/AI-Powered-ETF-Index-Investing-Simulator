@@ -9,14 +9,13 @@ and financial/geopolitical news sentiment analysis with FinBERT.
 
 ---
 
-## Project submission
+## About the project
 
 | | |
 |---|---|
-| **Group** | Udit Bhattarai, Lotus Nyaupane, Dipen Gaihre |
+| **Team of 3** | Udit Bhattarai, Lotus Nyaupane, Dipen Gaihre |
 | **Repository** | https://github.com/uditbh123/AI-Powered-ETF-Index-Investing-Simulator |
-| **Demo video (≤ 10 min)** | `<PASTE YOUTUBE LINK HERE>` — must play without being signed in |
-| **Timeline** | 8 weeks, ~135 h/person (~405 h total) |
+| **Timeline** | 8 weeks, planned at ~135 h/person (~405 h total) |
 
 ### Final results
 
@@ -38,17 +37,6 @@ A complete, deployed, end-to-end application — not a prototype:
 - **Hardened** against the main failure modes found during testing: unbounded
   simulations (load-shedding with `503`), non-finite price rows, path-traversal
   on the SPA fallback, and accidental dependency leakage into the runtime image.
-
-### Roles and hours
-
-_The project plan allocated ~135 h/person over 8 weeks. Fill in the actual
-per-member hours and confirm the role split below before submitting._
-
-| Member | Role | Hours |
-|---|---|---|
-| Udit Bhattarai | `<role>` — backend, deployment | `<h>` |
-| Lotus Nyaupane | `<role>` | `<h>` |
-| Dipen Gaihre | `<role>` | `<h>` |
 
 ### What we learned
 
