@@ -17,6 +17,9 @@ and financial/geopolitical news sentiment analysis with FinBERT.
 | **Repository** | https://github.com/uditbh123/AI-Powered-ETF-Index-Investing-Simulator |
 | **Timeline** | 8 weeks, planned at ~135 h/person (~405 h total) |
 
+**Udit Bhattarai's contributions:** worked across most of the project as one of three
+team members, including the data pipeline, the FastAPI backend and the React pages.
+
 ### Final results
 
 A complete, deployed, end-to-end application — not a prototype:
